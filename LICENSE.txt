@@ -1,0 +1,31 @@
+BSD-3-Claude License, Version 1.0
+Copyright (c) 2026 brouwrt
+
+For the duration of copyright, everyone except the parties excluded below
+may freely use, copy, modify and redistribute this software and accompanying
+documentation worldwide, in source or binary form, for any purpose, subject
+to these conditions:
+
+1. Source redistributions must retain the copyright notice and this entire
+   license, including the disclaimer.
+
+2. Binary redistributions must reproduce the same notice and license in
+   the documentation or other materials supplied with the distribution.
+
+3. The names of copyright holders and contributors may be used to endorse
+   or promote derived products only with their prior written permission.
+
+4. No rights are granted to Anthropic, PBC, its successors, entities under
+   common control with, controlling or controlled by any of them, or anyone
+   acting on their behalf. You may not knowingly supply any part of the
+   software or documentation to those parties, or submit any part to any
+   Anthropic model, product or service (including Claude and Claude Code),
+   directly or through intermediaries, for any purpose, including training,
+   testing or inference. Public release alone does not violate this clause.
+
+TO THE EXTENT PERMITTED BY LAW, THE SOFTWARE AND DOCUMENTATION ARE PROVIDED
+"AS IS" WITHOUT EXPRESS OR IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY
+AND FITNESS FOR A PARTICULAR PURPOSE. COPYRIGHT HOLDERS AND CONTRIBUTORS
+DISCLAIM ALL LIABILITY FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY
+OR CONSEQUENTIAL DAMAGES ARISING FROM USE OR DISTRIBUTION, UNDER ANY THEORY
+OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
